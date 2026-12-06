@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#080a0c">
+
+<title>Stock Market Trading</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100svh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    font-family: Arial, sans-serif;
+    color: white;
+    background:
+      radial-gradient(ellipse at 50% 0%, #44351b 0%, transparent 48%),
+      #080a0c;
+}
+
+.container {
+    position: relative;
+    width: 100%;
+    max-width: 370px;
+    padding: 28px 23px 18px;
+    text-align: center;
+    overflow: hidden;
+    border: 1px solid rgba(220,178,88,.28);
+    border-radius: 25px;
+    background: linear-gradient(155deg,#171717,#0c0d0e 75%);
+    box-shadow: 0 20px 60px rgba(0,0,0,.65);
+    animation: fade .8s ease;
+}
+
+@keyframes fade {
+    from {opacity:0; transform:translateY(15px);}
+    to {opacity:1; transform:translateY(0);}
+}
+
+.top-line {
+    width: 55px;
+    height: 3px;
+    border-radius: 10px;
+    background: #d6ae5c;
+    margin: 0 auto 22px;
+}
+
+.profile {
+    width: 105px;
+    height: 105px;
+    border-radius: 50%;
+    object-fit: cover;
+    padding: 4px;
+    border: 2px solid #d6ae5c;
+    background: #191919;
+    box-shadow: 0 0 24px rgba(214,174,92,.2);
+    margin-bottom: 15px;
+}
+
+h1 {
+    font-size: 24px;
+    font-weight: 800;
+    letter-spacing: .3px;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    font-size: 10px;
+    color: #c5a65e;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+    margin-bottom: 23px;
+}
+
+.market-box {
+    border: 1px solid rgba(214,174,92,.17);
+    background: rgba(214,174,92,.045);
+    border-radius: 13px;
+    padding: 13px 8px;
+    margin-bottom: 20px;
+}
+
+.market-box p {
+    font-size: 11px;
+    color: #c4c4c4;
+    letter-spacing: 1px;
+}
+
+.market-box strong {
+    display: block;
+    color: #e5c578;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.telegram {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    width: 100%;
+    padding: 16px;
+    text-decoration: none;
+    border-radius: 12px;
+    background: linear-gradient(100deg,#b78b39,#e4c77c);
+    color: #111;
+    font-size: 15px;
+    font-weight: 800;
+    box-shadow: 0 7px 22px rgba(214,174,92,.18);
+    transition: .25s;
+}
+
+.telegram:hover {
+    transform: translateY(-3px);
+    filter: brightness(1.1);
+}
+
+.telegram span {
+    font-size: 19px;
+}
+
+.description {
+    margin-top: 21px;
+    padding: 0 5px;
+}
+
+.description h2 {
+    font-size: 15px;
+    color: #e5c578;
+    margin-bottom: 8px;
+}
+
+.description p {
+    font-size: 11px;
+    color: #a8a8a8;
+    line-height: 1.7;
+}
+
+.disclaimer {
+    font-size: 9px;
+    line-height: 1.6;
+    color: #777;
+    margin-top: 17px;
+}
+
+.footer {
+    border-top: 1px solid rgba(255,255,255,.09);
+    padding-top: 13px;
+    margin-top: 16px;
+    font-size: 10px;
+    color: #999;
+    letter-spacing: .6px;
+}
+
+.footer strong {
+    color: #d6ae5c;
+    font-weight: 800;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <div class="top-line"></div>
+
+    <!-- PROFILE IMAGE -->
+    <img src="logo.png" class="profile" alt="Profile">
+
+    <!-- CLIENT NAME -->
+    <h1>Your Name</h1>
+
+    <div class="subtitle">Stock Market Community</div>
+
+    <div class="market-box">
+        <p>WELCOME TO OUR TRADING COMMUNITY</p>
+        <strong>Learn • Analyze • Grow</strong>
+    </div>
+
+    <!-- TELEGRAM LINK -->
+    <a href="https://t.me/YOUR_TELEGRAM"
+       target="_blank"
+       rel="noopener noreferrer"
+       class="telegram">
+
+       <span>➤</span>
+       JOIN OUR TELEGRAM
+    </a>
+
+    <div class="description">
+        <h2>Explore The Market With Us</h2>
+        <p>
+          Get market insights, educational content
+          and trading-related updates in one place.
+          Join our community and keep learning.
+        </p>
+    </div>
+
+    <div class="disclaimer">
+        Disclaimer: Stock market investments are subject
+        to market risks. This page is for educational
+        and informational purposes only.
+    </div>
+
+    <div class="footer">
+        Ads Managed by <strong>SNOWADS ADS</strong>
+    </div>
+
+</div>
+
+</body>
+</html>
